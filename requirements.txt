@@ -1,0 +1,7 @@
+google-genai
+transformers
+sentencepiece
+torch
+PyPDF2
+python-docx
+gradio
